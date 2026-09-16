@@ -1,6 +1,13 @@
-Thank you for taking the time to open this book, my intention is to help those who seek a deeper knowledge of what we call “artificial intelligence” or machine learning is and how they can help you more. The overarching premise of this book is simply “How do I get as much rich functionality for the least cost?” 
+# A Baby Boomer Bridging the Chasm Between Gen X and Gen Z
 
-My career over 35 years as a project manager and business analyst in global banking and re-insurance gave me a fabulous insight into how the big guns go about their IT changes. How they analyse, evaluate and settle upon their strategies, establish the budget resources and timeframes with which they execute that strategy. I estimate that in my career close to £1BN has been under my control as I steered the sometime very large teams towards our goal. Every penny was justified and had a business reason for being spent. 
-A side effect of managing such funds has made me acutely cost conscious. I believe sharing my scepticism of the costs to achieve possibly complex goals, is of value to all businesses and managers who lack huge budgets for change and would gain super advantages if they could invest in a program of change.
+> Thank you for visiting this section.Vibe coding and agentic AI are opening software development to people who have never been professional programmers. Ideas that once required specialist IT teams can now be explored through simple prompts.
 
-I have striven to find a balance between plain English. Occasionally terminology the more technical teams employ and throw about in their correspondence and conversations will appear and I will explain. This book has a companion web site where the code and copies of the key documents referred to in this book have been stored. 
+Generating code is only the beginning. The discipline, rigour, and governance that global corporations apply to achieve scalability, robustness, security, and longevity must not be forgotten.
+
+After more than 35 years as a project manager and business analyst in global banking and reinsurance, I bring experience in managing large-scale business and IT change, budgets, and teams. That experience has made me acutely conscious of cost, value, and the benfits of total ownership of the entire  process of chnage.
+
+My aim is simple: to help people achieve meaningful functionality at the lowest practical cost, without sacrificing the discipline needed to build solutions that last.
+
+I hope to bridge generations by combining the experience and rigour of traditional IT with the accessibility of modern AI.
+
+AI may help you build it. Discipline determines whether it will stand the test of time.
